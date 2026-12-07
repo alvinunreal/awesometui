@@ -9,8 +9,8 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Projects](https://img.shields.io/badge/projects-1%2C395-b8860b?style=flat-square)](#contents)
 [![Categories](https://img.shields.io/badge/categories-19-3b7dd8?style=flat-square)](#contents)
-[![Deep dives](https://img.shields.io/badge/deep_dives-140-8a4fff?style=flat-square)](https://awesometui.com)
-[![Updated](https://img.shields.io/badge/synced-2026-11-30-2ea043?style=flat-square)](#how-this-list-is-built)
+[![Deep dives](https://img.shields.io/badge/deep_dives-151-8a4fff?style=flat-square)](https://awesometui.com)
+[![Updated](https://img.shields.io/badge/synced-2026-12-07-2ea043?style=flat-square)](#how-this-list-is-built)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
 **[awesometui.com](https://awesometui.com)** · **[Submit a tool](https://awesometui.com/contribute)** · **[Newsletter](https://awesometui.com/newsletter)** · **[RSS](https://awesometui.com/rss.xml)** · **[Contributing](#contributing)**
@@ -23,7 +23,7 @@
 
 A good TUI is fast, focused, keyboard-native, useful, and personal. It respects attention and makes serious work feel close at hand. Panes, logs, shortcuts, fuzzy search, colors, progress bars — the quiet joy of a tool made by someone who uses it every day.
 
-This README is generated from the live catalog at [awesometui.com](https://awesometui.com): **1,395 published projects** across **19 categories** and **12 focused sub-collections**. Every entry is a real GitHub repository that was imported, classified, and reviewed for being an actual terminal UI (not just a CLI). Star counts and languages are synced from GitHub; 140 projects also have a full **deep dive** page with install options, keybindings, and screenshots.
+This README is generated from the live catalog at [awesometui.com](https://awesometui.com): **1,395 published projects** across **19 categories** and **12 focused sub-collections**. Every entry is a real GitHub repository that was imported, classified, and reviewed for being an actual terminal UI (not just a CLI). Star counts and languages are synced from GitHub; 151 projects also have a full **deep dive** page with install options, keybindings, and screenshots.
 
 Within each section, projects are ordered by GitHub stars — stars are context, not a verdict. Scroll past the famous ones; the small tools are often the most interesting.
 
@@ -197,7 +197,7 @@ _HTTP clients, REST/GraphQL runners, gRPC interfaces, and API testing tools._
 - [envx](https://github.com/mikeleppane/envx) - A powerful and secure environment variable manager for developers, featuring an intuitive Terminal User Interface (TUI) and comprehensive command-line interface. <sub>`Rust` · ★ 233</sub>
 - [Livediff](https://github.com/SoCkEt7/Livediff) - 👁️ Real-time file monitoring with beautiful live diff visualization in the terminal. Built in Rust 🦀. <sub>`Rust` · ★ 233</sub>
 - [splashboard](https://github.com/unhappychoice/splashboard) - A customizable terminal splash screen with plugin-based data sources. <sub>`Rust` · ★ 223</sub>
-- [mandible](https://github.com/AS-FOSS/mandible) - A Universal TUI Manual Viewer for CLI Tools in Rust. <sub>`Rust` · ★ 222</sub>
+- [mandible](https://github.com/AS-FOSS/mandible) - A Universal TUI Manual Viewer for CLI Tools in Rust. <sub>`Rust` · ★ 222 · [deep dive](https://awesometui.com/mandible)</sub>
 - [lazymake](https://github.com/rshelekhov/lazymake) - Modern TUI for Makefiles with interactive target selection, dependency visualization, and command safety analysis. <sub>`Go` · ★ 216</sub>
 - [invidtui](https://github.com/darkhz/invidtui) - A TUI based Invidious client. <sub>`Go` · ★ 204</sub>
 - [hapless](https://github.com/bmwant/hapless) - Run and manage background processes. <sub>`Python` · ★ 203</sub>
@@ -355,7 +355,7 @@ _HTTP clients, REST/GraphQL runners, gRPC interfaces, and API testing tools._
 - [git-scope](https://github.com/Bharath-code/git-scope) - A fast TUI to see the status of all git repositories on your machine. <sub>`Go` · ★ 125</sub>
 - [gitv](https://github.com/JayanAXHF/gitv) - Gitv is a terminal-based viewer for GitHub issues. It allows you to view and manage your GitHub issues directly from the terminal. <sub>`Rust` · ★ 115</sub>
 - [pyautogit](https://github.com/jwlodek/pyautogit) - A TUI for working with git repositories written in python using pycui. <sub>`Python` · ★ 111</sub>
-- [gitwig](https://github.com/tareqmy/gitwig) - A rust based tui an alternative to sourcetree. <sub>`Rust` · ★ 92</sub>
+- [gitwig](https://github.com/tareqmy/gitwig) - A rust based tui an alternative to sourcetree. <sub>`Rust` · ★ 92 · [deep dive](https://awesometui.com/gitwig)</sub>
 - [gitsnip](https://github.com/dagimg-dot/gitsnip) - A CLI tool to download specific folders from a git repository. <sub>`Go` · ★ 91</sub>
 - [brows](https://github.com/rubysolo/brows) - CLI GitHub release browser. <sub>`Go` · ★ 86</sub>
 - [act3](https://github.com/dhth/act3) - Glance at the last 3 runs of your GitHub Actions workflows. <sub>`Go` · ★ 82</sub>
@@ -639,7 +639,7 @@ _Cluster management, pod inspection, log tailing, and resource view TUIs._
 - [wander](https://github.com/robinovitch61/wander) - A terminal app/TUI for HashiCorp Nomad. <sub>`Go` · ★ 481</sub>
 - [argonaut](https://github.com/darksworm/argonaut) - Keyboard-first terminal UI for Argo CD. Browse apps, scope by clusters/namespaces/projects, stream live resource status, trigger syncs, inspect diffs, and roll back safely — all without leaving your… <sub>`Go` · ★ 463</sub>
 - [tori-cli](https://github.com/thobiasn/tori-cli) - Docker server monitoring without the stack. Metrics, logs, and alerts from your terminal. Single binary, zero exposed ports, SSH-only. <sub>`Go` · ★ 318</sub>
-- [flowrs](https://github.com/jvanbuel/flowrs) - Flowrs is a TUI application for Apache Airflow that allows you to monitor, inspect and trigger Airflow DAGs from the comforts of your terminal. <sub>`Rust` · ★ 174</sub>
+- [flowrs](https://github.com/jvanbuel/flowrs) - Flowrs is a TUI application for Apache Airflow that allows you to monitor, inspect and trigger Airflow DAGs from the comforts of your terminal. <sub>`Rust` · ★ 174 · [deep dive](https://awesometui.com/flowrs)</sub>
 - [htui](https://github.com/PierreKieffer/htui) - Heroku Terminal User Interface. <sub>`Go` · ★ 123</sub>
 - [ddqa](https://github.com/DataDog/ddqa) - Datadog's QA manager for releases of GitHub repositories. <sub>`Python` · ★ 109</sub>
 - [ddv](https://github.com/lusingander/ddv) - Terminal DynamoDB Viewer ⚡️. <sub>`Rust` · ★ 103</sub>
@@ -815,7 +815,7 @@ _SSH managers, multiplexer helpers, remote session tools, and connection launche
 - [clidle](https://github.com/ajeetdsouza/clidle) - Play Wordle over SSH. <sub>`Go` · ★ 638</sub>
 - [xfr](https://github.com/lance0/xfr) - A modern iperf3 alternative with a live TUI, multi-client server, and QUIC support. Built in Rust. <sub>`Rust` · ★ 545</sub>
 - [pingtop](https://github.com/laixintao/pingtop) - 🏓Ping multiple servers and show results in a top-like terminal UI. <sub>`Python` · ★ 541</sub>
-- [network-doctor](https://github.com/heymaikol/network-doctor) - Network Doctor is a cross-platform network troubleshooting TUI that turns interface, DNS, TCP, TLS, HTTP, proxy, and path-MTU checks into one plain-English diagnosis. <sub>`Go` · ★ 428</sub>
+- [network-doctor](https://github.com/heymaikol/network-doctor) - Network Doctor is a cross-platform network troubleshooting TUI that turns interface, DNS, TCP, TLS, HTTP, proxy, and path-MTU checks into one plain-English diagnosis. <sub>`Go` · ★ 428 · [deep dive](https://awesometui.com/network-doctor)</sub>
 - [slurm](https://github.com/mattthias/slurm) - Yet another network load monitor. <sub>`C` · ★ 424</sub>
 - [dug](https://github.com/unfrl/dug) - A global DNS propagation checker that gives pretty output. Written in dotnet core. <sub>`C#` · ★ 372</sub>
 - [netshow](https://github.com/taylorwilsdon/netshow) - Lightweight, performant interactive network connection monitor with friendly service names. <sub>`Python` · ★ 364</sub>
@@ -924,9 +924,9 @@ _Package search, updater interfaces, brew/apt/pacman TUIs, and dependency manage
 - [fubar](https://github.com/irishmaestro/fubar) - Formidable Unix Binary Arsenal & Repository. TUI built for offline payload generation, retrieval, and exfiltration. <sub>`Rust` · ★ 63</sub>
 - [zigfetch](https://github.com/utox39/zigfetch) - Zigfetch is a minimal neofetch/fastfetch like system information tool. <sub>`Zig` · ★ 53</sub>
 - [monitui](https://github.com/nathaniel-fargo/monitui) - A lovely tui for wrangling your hyprland monitors like nobodies business. built with rust ofc ofc. <sub>`Rust` · ★ 47</sub>
-- [pkgtui](https://github.com/padovanl/pkgtui) - 🐧 A fast & intuitive terminal UI for managing APT and Snap packages on Linux. 📦⚡. <sub>`Go` · ★ 18</sub>
+- [pkgtui](https://github.com/padovanl/pkgtui) - 🐧 A fast & intuitive terminal UI for managing APT and Snap packages on Linux. 📦⚡. <sub>`Go` · ★ 18 · [deep dive](https://awesometui.com/pkgtui)</sub>
 - [Aperture](https://github.com/stylebending/Aperture) - Diagnostic tui for Windows power users. <sub>`Rust` · ★ 16 · [deep dive](https://awesometui.com/aperture)</sub>
-- [tuicc](https://github.com/Lshika-linux/tuicc) - TUI control center for tiling WMs (Sway, working on i3, more coming). One key, one place — windowswitcher, WS reconstruction from tree, launcher, sessions - save and restore, WiFi, BT, media control,… <sub>`Python` · ★ 13</sub>
+- [tuicc](https://github.com/Lshika-linux/tuicc) - TUI control center for tiling WMs (Sway, working on i3, more coming). One key, one place — windowswitcher, WS reconstruction from tree, launcher, sessions - save and restore, WiFi, BT, media control,… <sub>`Python` · ★ 13 · [deep dive](https://awesometui.com/tuicc)</sub>
 - [steam_friends_list_tui](https://github.com/AdamWHY2K/steam_friends_list_tui) - View your steam friends list from the commandline. <sub>`C#` · ★ 5</sub>
 - [whirr](https://github.com/scoobynko/whirr) - MacOS system dashboard for your terminal. No sudo, no mouse. Your localhost servers and Claude sessions are in there too, one key away. <sub>`Rust` · ★ 3 · [deep dive](https://awesometui.com/whirr)</sub>
 
@@ -1105,7 +1105,7 @@ _Package search, updater interfaces, brew/apt/pacman TUIs, and dependency manage
 - [termdbms](https://github.com/mathaou/termdbms) - A TUI for viewing and editing database files. <sub>`Go` · ★ 1.8k</sub>
 - [dolphie](https://github.com/charles-001/dolphie) - Your single pane of glass for real-time analytics into MySQL/MariaDB & ProxySQL. <sub>`Python` · ★ 1.2k</sub>
 - [go-qo](https://github.com/kiki-ki/go-qo) - Qo is an interactive TUI to query JSON and CSV using SQL. <sub>`Go` · ★ 400</sub>
-- [sabiql](https://github.com/riii111/sabiql) - Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust. <sub>`Rust` · ★ 317</sub>
+- [sabiql](https://github.com/riii111/sabiql) - Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust. <sub>`Rust` · ★ 317 · [deep dive](https://awesometui.com/sabiql)</sub>
 - [chdig](https://github.com/azat/chdig) - Dig into ClickHouse with TUI interface. <sub>`Rust` · ★ 300</sub>
 - [squix](https://github.com/eduardofuncao/squix) - A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea. <sub>`Go` · ★ 273</sub>
 - [vi-mongo](https://github.com/kopecmaciej/vi-mongo) - MongoDB TUI manager designed to simplify data visualization and quick manipulation. <sub>`Go` · ★ 248</sub>
@@ -1116,7 +1116,7 @@ _Package search, updater interfaces, brew/apt/pacman TUIs, and dependency manage
 - [sqlmux](https://github.com/kackerx/sqlmux) - A tmux-style terminal database client with Vim keybindings for PostgreSQL, MySQL, Redis, and more. <sub>`Go` · ★ 85</sub>
 - [lazydb](https://github.com/yelog/lazydb) - A beautiful and convenient TUI database client with MCP support. <sub>`Rust` · ★ 62 · [deep dive](https://awesometui.com/lazydb)</sub>
 - [Dexo](https://github.com/KingDasWinx/Dexo) - A terminal database workbench for PostgreSQL, MySQL, MariaDB and SQLite, with guardrails for AI agents. Written in Rust. <sub>`Rust` · ★ 49</sub>
-- [dbcls](https://github.com/Sets88/dbcls) - DbCls is a powerful terminal database client that supports various databases. <sub>`Python` · ★ 48</sub>
+- [dbcls](https://github.com/Sets88/dbcls) - DbCls is a powerful terminal database client that supports various databases. <sub>`Python` · ★ 48 · [deep dive](https://awesometui.com/dbcls)</sub>
 - [squall](https://github.com/driscollis/squall) - A TUI SQLite Viewer and Editor. <sub>`Python` · ★ 45</sub>
 - [etcd-walker](https://github.com/nexusriot/etcd-walker) - Opensource TUI tool for etcd. <sub>`Go` · ★ 26</sub>
 - [badger](https://github.com/nikitazigman/badger) - Low-level db file format visualizer. <sub>`Go` · ★ 17 · [deep dive](https://awesometui.com/badger)</sub>
@@ -1280,7 +1280,7 @@ _IMAP/SMTP terminal mail clients, inbox triage tools, and TUI email readers._
 - [fsel](https://github.com/Mjoyufull/fsel) - Fast TUI app launcher and fuzzy finder for GNU/Linux and BSD. <sub>`Rust` · ★ 475 · [deep dive](https://awesometui.com/fsel)</sub>
 - [budget-tracker-tui](https://github.com/Feromond/budget-tracker-tui) - A TUI budget tracker app built in rust. Designed to track income and expenses and help visualize and gather basic insights from your transactions. <sub>`Rust` · ★ 374</sub>
 - [hours](https://github.com/dhth/hours) - A no-frills time tracking toolkit for command line nerds. <sub>`Go` · ★ 351</sub>
-- [toofan](https://github.com/vyrx-dev/toofan) - A minimal, lightning-fast typing TUI for your terminal. <sub>`Go` · ★ 349</sub>
+- [toofan](https://github.com/vyrx-dev/toofan) - A minimal, lightning-fast typing TUI for your terminal. <sub>`Go` · ★ 349 · [deep dive](https://awesometui.com/toofan)</sub>
 - [mirador](https://github.com/jchultarsky/mirador) - An opinionated personal dashboard for your terminal — world clocks, calendar and agenda, weather, tasks, notes, markets and live system metrics in a tab you leave open all day. Rust + ratatui. <sub>`Rust` · ★ 324 · [deep dive](https://awesometui.com/mirador)</sub>
 - [tsuzuri](https://github.com/jaisuriya-11/tsuzuri) - Block-based notebook for the terminal. Plain Markdown files, Vim editing, live preview, boards, calendars and 96 themes. <sub>`Go` · ★ 323</sub>
 - [glues](https://github.com/gluesql/glues) - Vim-inspired TUI note-taking app with multi-backend storage — privacy-focused. <sub>`Rust` · ★ 283</sub>
@@ -1617,7 +1617,7 @@ _Spotify, MPD, local audio players, and radio stream TUIs._
 - [countryfetch](https://github.com/nik-rev/countryfetch) - A Command-line tool similar to Neofetch for obtaining information about your country. <sub>`Rust` · ★ 281</sub>
 - [moji](https://github.com/Microck/moji) - Find and download fonts from the terminal. <sub>`Go` · ★ 257</sub>
 - [tzupdate](https://github.com/cdown/tzupdate) - Set the system timezone based on IP geolocation. <sub>`Rust` · ★ 243</sub>
-- [tincan-cli](https://github.com/bilalyazicioglu/tincan-cli) - Serverless peer-to-peer voice and text chat for your terminal. No accounts or central server. Peers connect directly over encrypted QUIC. <sub>`Rust` · ★ 212</sub>
+- [tincan-cli](https://github.com/bilalyazicioglu/tincan-cli) - Serverless peer-to-peer voice and text chat for your terminal. No accounts or central server. Peers connect directly over encrypted QUIC. <sub>`Rust` · ★ 212 · [deep dive](https://awesometui.com/tincan-cli)</sub>
 - [Terrascope](https://github.com/a-shygun/Terrascope) - Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers. <sub>`Python` · ★ 210</sub>
 - [petiglyph](https://github.com/petipoua/petiglyph) - Petiglyph is a TUI and CLI tool for turning images and videos into custom font glyphs. <sub>`Rust` · ★ 206</sub>
 - [cbirds](https://github.com/clainstone/cbirds) - A flock of birds in your terminal: Craig Reynolds' boids, in braille in any terminal and as sprites in Kitty and Ghostty. One C99 program, no dependencies. Linux and macOS. <sub>`C` · ★ 200</sub>
@@ -1646,7 +1646,7 @@ _Spotify, MPD, local audio players, and radio stream TUIs._
 - [incplot](https://github.com/InCom-0/incplot) - CLI tool for drawing great looking plots in the terminal and in HTML focused on user ergonomics and simplicity. <sub>`CMake` · ★ 105</sub>
 - [outside](https://github.com/BaconIsAVeg/outside) - A multi-purpose weather client for your terminal! <sub>`Rust` · ★ 105</sub>
 - [ADS-B_TUI](https://github.com/j4v3l/ADS-B_TUI) - A modern, fast, and user-friendly terminal interface for tracking aircraft using ADS-B data. Display real-time flight information in a beautiful table format with country flags, routes, and more. <sub>`Rust` · ★ 101</sub>
-- [aria2tui](https://github.com/grimandgreedy/aria2tui) - Aria2TUI is a TUI client for the Aria2 download utility. <sub>`Python` · ★ 97</sub>
+- [aria2tui](https://github.com/grimandgreedy/aria2tui) - Aria2TUI is a TUI client for the Aria2 download utility. <sub>`Python` · ★ 97 · [deep dive](https://awesometui.com/aria2tui)</sub>
 - [termpicker](https://github.com/ChausseBenjamin/termpicker) - A color picker for the terminal. <sub>`Go` · ★ 97</sub>
 - [putzen-rs](https://github.com/sassman/putzen-rs) - "putzen" is German and means cleaning. It helps keeping your disk clean of build and dependency artifacts safely. <sub>`Rust` · ★ 92</sub>
 - [rustormy](https://github.com/Tairesh/rustormy) - 🌦️ Minimal neofetch-like weather CLI. <sub>`Rust` · ★ 91</sub>
@@ -1682,7 +1682,7 @@ _Spotify, MPD, local audio players, and radio stream TUIs._
 
 ## Spotlight
 
-Projects with a full deep-dive page on awesometui.com — overview, source-backed install options, keybindings, and screenshots. All 140 are marked **deep dive** throughout this list; here are the most-starred.
+Projects with a full deep-dive page on awesometui.com — overview, source-backed install options, keybindings, and screenshots. All 151 are marked **deep dive** throughout this list; here are the most-starred.
 
 | Project | What it is | Language | Stars | |
 |---|---|---|---|---|
@@ -1767,7 +1767,7 @@ What belongs: real terminal user interfaces — interactive, keyboard-driven, dr
 
 <div align="center">
 
-<sub>Synced 2026-11-30 05:25 UTC from <a href="https://awesometui.com">awesometui.com</a> · 1,395 projects · Made for people who love the terminal.</sub>
+<sub>Synced 2026-12-07 05:24 UTC from <a href="https://awesometui.com">awesometui.com</a> · 1,395 projects · Made for people who love the terminal.</sub>
 
 <sub>To the extent possible under law, this list is released under <a href="LICENSE">CC0 1.0</a>. Project names and descriptions belong to their authors.</sub>
 
