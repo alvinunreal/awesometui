@@ -13,7 +13,7 @@
 [![Updated](https://img.shields.io/badge/synced-2026-12-21-2ea043?style=flat-square)](#how-this-list-is-built)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 
-**[awesometui.com](https://awesometui.com)** · **[Submit a tool](https://awesometui.com/contribute)** · **[Newsletter](https://awesometui.com/newsletter)** · **[RSS](https://awesometui.com/rss.xml)** · **[Contributing](#contributing)**
+**[awesometui.com](https://awesometui.com)** · **[Submit a tool](https://awesometui.com/contribute)** · **[Newsletter](https://awesometui.com/newsletter)** · **[RSS](https://awesometui.com/rss.xml)** · **[Contributing](#contributing)** · **[Open-Source Trust Audit](https://trustopensourcealternative.com/submit)**
 
 </div>
 
@@ -1824,6 +1824,7 @@ The list is generated, so edits to `README.md` by hand will be overwritten. Inst
 - **Add a TUI** — submit it at [awesometui.com/contribute](https://awesometui.com/contribute). It gets imported from GitHub, classified, and published to the catalog, and lands here on the next sync.
 - **Fix a category, description, or dead project** — [open an issue](https://github.com/alvinunreal/awesometui/issues/new/choose) with the repo and what is wrong.
 - **Maintainers** — sign in with GitHub at [awesometui.com/my-projects](https://awesometui.com/my-projects) to claim your project, correct its metadata, and add screenshots.
+- **Open-source alternative to paid software?** — get a free manual license, paywall, and maintenance audit plus an embeddable GitHub README Trust Seal at [trustopensourcealternative.com/submit](https://trustopensourcealternative.com/submit).
 - **Improve the generator** — pull requests to `scripts/build.mjs`, the workflow, or this repo's docs are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 What belongs: real terminal user interfaces — interactive, keyboard-driven, drawn in the terminal. Plain CLIs, GUI apps, and web dashboards are out of scope. Libraries and frameworks for building TUIs are in.

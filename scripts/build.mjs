@@ -249,7 +249,7 @@ function buildReadme(projects, generatedAt) {
   out(`[![Updated](https://img.shields.io/badge/synced-${date}-2ea043?style=flat-square)](#how-this-list-is-built)`);
   out('[![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](LICENSE)');
   out();
-  out('**[awesometui.com](https://awesometui.com)** · **[Submit a tool](https://awesometui.com/contribute)** · **[Newsletter](https://awesometui.com/newsletter)** · **[RSS](https://awesometui.com/rss.xml)** · **[Contributing](#contributing)**');
+  out('**[awesometui.com](https://awesometui.com)** · **[Submit a tool](https://awesometui.com/contribute)** · **[Newsletter](https://awesometui.com/newsletter)** · **[RSS](https://awesometui.com/rss.xml)** · **[Contributing](#contributing)** · **[Open-Source Trust Audit](https://trustopensourcealternative.com/submit)**');
   out();
   out('</div>');
   out();
@@ -364,6 +364,7 @@ function buildReadme(projects, generatedAt) {
   out('- **Add a TUI** — submit it at [awesometui.com/contribute](https://awesometui.com/contribute). It gets imported from GitHub, classified, and published to the catalog, and lands here on the next sync.');
   out('- **Fix a category, description, or dead project** — [open an issue](https://github.com/alvinunreal/awesometui/issues/new/choose) with the repo and what is wrong.');
   out('- **Maintainers** — sign in with GitHub at [awesometui.com/my-projects](https://awesometui.com/my-projects) to claim your project, correct its metadata, and add screenshots.');
+  out('- **Open-source alternative to paid software?** — get a free manual license, paywall, and maintenance audit plus an embeddable GitHub README Trust Seal at [trustopensourcealternative.com/submit](https://trustopensourcealternative.com/submit).');
   out('- **Improve the generator** — pull requests to `scripts/build.mjs`, the workflow, or this repo\'s docs are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).');
   out();
   out('What belongs: real terminal user interfaces — interactive, keyboard-driven, drawn in the terminal. Plain CLIs, GUI apps, and web dashboards are out of scope. Libraries and frameworks for building TUIs are in.');
